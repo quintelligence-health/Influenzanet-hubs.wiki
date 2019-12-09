@@ -10,4 +10,4 @@ Then the monitoring dashboard can be shared by choosing the option “share” i
 
 ![Screenshot 10](https://github.com/joaopitacosta/images/blob/master/influenzanet8.png)
 
-Back to the [Influenzanet exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
+Back to the [Influenzanet exploratory dashboard](https://github.com/quintelligence-health/Influenzanet-hubs/wiki)
