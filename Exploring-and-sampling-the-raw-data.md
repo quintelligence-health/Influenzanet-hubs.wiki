@@ -15,4 +15,4 @@ The subset then contains only the articles annotated with ”abrupt fever”. Th
 
 ![Screenshot 3](https://github.com/joaopitacosta/images/blob/master/influenzanet2.png)
 
-Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/Influenzanet-hubs/wiki)
+Back to the [Influenzanet exploratory dashboard](https://github.com/quintelligence-health/Influenzanet-hubs/wiki)
