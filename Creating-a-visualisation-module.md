@@ -19,4 +19,4 @@ When the user is satisfied, (s)he can save the visualisation module using the op
 ![Screenshot 7](https://github.com/joaopitacosta/images/blob/master/influenzanet4.png)
 
 
-Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki/MEDLINE-exploratory-dashboard)
+Back to the [MEDLINE exploratory dashboard](https://github.com/quintelligence-health/Influenzanet-hubs/wiki)
