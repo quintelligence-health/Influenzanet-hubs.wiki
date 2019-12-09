@@ -12,4 +12,4 @@ in a Windows system. This will then initiate <do_all_bulk.py> that converts the 
 
 After the scripts are run, the user must initiate Kibana and enable the new index from the management menu.
 
-Back to the [Influenzanet exploratory dashboard](https://github.com/quintelligence-health/medline-dashboard/wiki)
+Back to the [Influenzanet exploratory dashboard](https://github.com/quintelligence-health/Influenzanet-hubs/wiki)
