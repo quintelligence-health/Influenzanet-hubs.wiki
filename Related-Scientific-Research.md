@@ -21,6 +21,6 @@ This analysis is done over a series of freely available software tools that impl
 
 ![TDA](https://github.com/joaopitacosta/images/blob/master/tda.png)
 
-[Read more about Influenzanet](http://www.joaopitacosta.eu/influenzalab)
+[Read more about the Topological Data Analysis of Influenzanet](http://www.joaopitacosta.eu/influenzalab)
 
 Back to the [Influenzanet Hubs Documentation](https://github.com/quintelligence-health/Influenzanet-hubs/wiki)
