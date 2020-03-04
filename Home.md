@@ -1,4 +1,4 @@
-# MEDLINE exploratory dashboard
+# Influenzanet exploratory dashboard
 
 In this exploratory Influenzanet-dedicated dashboard, the user can visualise the aspects of the Influenzanet data more related with its own study, create new visualisation modules representing the questions monitored, and query directly the data. The dashboard that we made available feeds on that dataset through the elasticSearch index. It is composed of several interactive visualisation modules that utilises the mouse hover when interacting and provide information through mouse-over messages on several aspects of the data based on particular queries of interest (e.g. a pie chart representing the volunteers that report “fever” during a selected period of time; or a bar chart showing different concepts included in the articles related to “vaccination” in the Influenzanet surveys). 
 
